@@ -114,7 +114,7 @@ ngEcs.$s('physics', {
 });
 ```
 
-## Entities
+## Add Entities
 
 An entity is essentially a container of one or more components.  Any property of the entity that does not begin with an underscore or dollar sign is considered a components.  There are several ways to create an entity.  The simplest method is to provide an array of components names:
 
