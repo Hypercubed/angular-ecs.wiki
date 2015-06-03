@@ -1,16 +1,3 @@
-
-# Why?
-
-There are many great game engines available for JavaScript. Many include all the pieces needed to develop games in JavaScript; a canvas based rendering engine, optimized and specialized game loop, pixel asset management, dependency injection, and so on. However, when developing a web game using AngularJS you may want to use only some parts of the game engine and leave other parts to Angular. To do this it often means playing tricks on the game engine to cooperate with AngularJS. Angular-ecs is a entity-component-system built for and with AngularJS. Angular-ecs was built to play nice with the angular architecture and to feel, as much as possible, like a native part of the angular framework.
-
-# What?
-
-Many ECS engines use linked lists internally to store game objects (entities, systems, etc).  They do this to optimize insertion and deletion.  These data structures don't play well with angular, especially angular directives.  The result of using another ECS engine is the need to constantly push ECS engine objects to JS Arrays for viewing in Angular.  I argue that if you are using angular for your view layer this costs outweighs the advantage during insert and delete (this is conjecture on my part, I could be wrong).  A second advantage is the ease of serialization.  ngEcs objects are easy to serialize to and from localstorage, a database, or rest api.
-
-# How?
-
-The Entity-component-system (ECS) pattern is an architectural pattern often used in game development. The ECS pattern follows the Composition over inheritance principle allowing greater flexibility in defining game entities. In ECS every game Entity consists of one or more components which add additional behavior or functionality. Therefore the behavior of an entity can be changed adding or removing components.
-
 # Quick Start
 
 ## Terminology
