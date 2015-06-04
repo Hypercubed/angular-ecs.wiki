@@ -1,5 +1,3 @@
-# Quick Start
-
 ## Terminology
 
 Entity: An entity is a general purpose object. In ngEcs an entity is a JavaScript object that contains a unique id and properties corresponding to components.
