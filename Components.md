@@ -1,5 +1,3 @@
-# Components
-
 A component is a collection of properties (state) and methods (behaviors) attached to a game entity.  Any property attached to an entity that does not start with a dollar sign or underscore is a component.  A component prototype (or class constructor) can be registered with ngEcs engine or added ad-hoc to entities.  A component is attached to an entity either during creation or later using the $add method.
 
 ## Unregistered components using bare objects.
