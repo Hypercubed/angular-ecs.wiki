@@ -6,7 +6,7 @@ Unregistered components can be added during entity construction by passing an ob
 
 ```
 var e = ngEcs.$e({
-	position: {x:0, y:0}
+  position: {x:0, y:0}
 });
 
 assert(e.position.x === 0);
@@ -30,34 +30,41 @@ e.$remove('position');
 assert(typeof e.position === undefined);
 ```
 
-## Unregistered components using a JavaScript class.
+## Unregistered components using a JavaScript class (discoraged)
 
 Components can also be class instances instantiated using a constructor function.
 
 ```
 function Vector(x,y) {
-	this.x = x || 0;
-	this.y = y || 0;
+  this.x = x || 0;
+  this.y = y || 0;
 }
 
 Vector.prototype.length = function() {
-	return Math.sqrt(this.x*this.x + this.y*this.y);
+  return Math.sqrt(this.x*this.x + this.y*this.y);
 }
 
 var e = ngEcs.$e({
-	position: new Vector(1,2);
+  position: new Vector(1,2);
 });
 
 assert(e.position.x === 1);
 assert(e.position instanceof Vector);
 ```
 
+Note that this method is discouraged as it makes it difficult to serialize entities.
+
 ## Registered components using a prototype object:
 
 A component can be registered using just an object prototype.
 
 ```
-ngEcs.$c('position', { x: 0, y: 0 });
+ngEcs.$c('position', { 
+  x: 0,
+  y: 0,
+  length: function() { /*.. */ }
+});
+
 var e = ngEcs.$e(['position']);
 
 assert(e.position.x === 0);
@@ -67,7 +74,11 @@ Note that the object in the `$c` call is prototype of the newly-created componen
 
 ```
 ngEcs.$e({
-	position: Object.create({ x: 0, y: 0 });
+  position: Object.create({ 
+    x: 0,
+    y: 0,
+    length: function() { /*.. */ }
+  });
 });
 ```
 
@@ -75,7 +86,7 @@ To set values for a component registered in this way pass a state object to the 
 
 ```
 var e = ngEcs.$e({
-	position: {x:1, y:2}
+  position: {x:1, y:2}
 });
 
 assert(e.position.x = 1);
@@ -85,7 +96,7 @@ This is equivalent to:
 
 ```
 ngEcs.$e({
-	position: angular.extend(Object.create(/* same */), {x:1, y:2});
+  position: angular.extend(Object.create({ x: 0, y: 0 }), {x:1, y:2});
 });
 ```
 
@@ -98,7 +109,7 @@ ngEcs.$c('position', Vector);
 ngEcs.$c('velocity', Vector);
 ```
 
-Then added to a component with:
+Then added to an entity with:
 
 ```
 ngEcs.$e(['position','velocity']]);
@@ -108,17 +119,17 @@ or
 
 ```
 ngEcs.$e({
-	position: {x:1, y:2},
-	velocity: {x:3, y:5},
+  position: {x:1, y:2},
+  velocity: {x:3, y:5},
 });
 ```
 
-Note that in this way the Vector constructor is called without any parameters (`new Vector()`).  The second example above is equivalent to:
+Note that in this way the Vector constructor is called without any parameters (in this example `new Vector()`).  The second example above is equivalent to:
 
 ```
 ngEcs.$e({
-	position: angular.extend(new Vector(), {x: 1, y: 2}),
-	position: angular.extend(new Vector(), {x: 3, y: 5}),
+  position: angular.extend(new Vector(), {x: 1, y: 2}),
+  velocity: angular.extend(new Vector(), {x: 3, y: 5}),
 });
 ```
 
@@ -127,12 +138,12 @@ ngEcs.$e({
 To inject values to the class constructor attach a $inject property to the constructor function.
 
 ```
-// Vector defined as above
+// Vector constructor as defined as above
 
 Vector.$inject = ['x','y'];
 
 var e = ngEcs.$e({
-	position: {x: 1, y: 2, z: 3}
+  position: {x: 1, y: 2, z: 3}
 });
 
 assert(e.position.x === 1);
