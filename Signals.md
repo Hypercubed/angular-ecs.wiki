@@ -1,6 +1,4 @@
-# ngEcs Signals
-
-Internally ngEcs uses js-signals for events and messaging.  Signals are attached to the ngEcs engine, entities, and to entity families.
+Internally ngEcs uses [js-signals](https://millermedeiros.github.io/js-signals/) for events and messaging.  Signals are attached to the ngEcs engine, entities, and to entity families.
 
 ## ngEcs
 
