@@ -151,4 +151,4 @@ assert(typeof e.position.z === 'undefined');
 assert(e.position instanceof Vector);
 ```
 
-Note that in this case the constructor is responsible for registering the component properties.
+Note that in this case the constructor is responsible for registering the component properties.  This method si great for turning 3rd party object constructors into ngEcs components.
