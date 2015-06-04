@@ -2,9 +2,9 @@ Internally ngEcs uses [js-signals](https://millermedeiros.github.io/js-signals/)
 
 ## ngEcs
 
-`.started`  -- Dispatched when ngEcs.start() is called.
+`.started`  -- Dispatched when `ngEcs.start()` is called.
 
-`.stopped`  -- Dispatched when ngEcs.stop() is called.
+`.stopped`  -- Dispatched when `ngEcs.stop()` is called.
 
 `.updated`  -- Dispatched when the update loop is triggered (for example `ngEcs.$update()` or during the game loop).
 
