@@ -8,7 +8,7 @@ System: A system is a set of functions an d properties that performs global acti
 
 ## Define a Component
 
-Components in ngEcs are defined by standard JavaScript Object constructor functions. You define a component using a "protyype" object or with a JS object constructor function.
+Components in ngEcs are defined by standard JavaScript Object constructor functions. You define a component using a prototype object or with a JS object constructor function. (see [components](../components) for more information of creating components)
 
 The simplest way to define a component constructor is to provide a "prototype" object:
 
@@ -19,20 +19,13 @@ ngEcs.$c('position', {x: 0, y: 0});
 However, to define component behaviors use a JS object constructor function:
 
 ```js
-function Vector() {
-  this.x = 0;
-  this.y = 0;
+function Vector(x,y) {
+  this.x = x || 0;
+  this.y = y || 0;
 }
 
-Vector.prototype.init = function(x,y) {
-  this.x = x;
-  this.y = y;
-};
-
-Vector.prototype.scale = function(s) {
-  this.x *= s;
-  this.y *= s;
-  return this;
+Vector.prototype.length= function(x,y) {
+  return Math.sqrt(this.x*this.x + this.y*this.y);
 };
 
 ngEcs.$c('position', Vector);
@@ -40,7 +33,6 @@ ngEcs.$c('velocity', Vector);
 ```
 
 Notice that the same constructor can be used to defined multiple components.
-
 
 ## Define a System
 
@@ -50,10 +42,10 @@ A system is responsible for updating entities.
 ngEcs.$s('physics', {
   $require: ['position', 'velocity'],
   $update: function (dt) {
-    // called once per update cycle
+    // called (at least) once per update cycle
   },
   $updateEach: function (entity, dt) {
-    // called once per entity per update cycle
+    // called (at least) once per entity per update cycle
     position = entity.position;
     velocity = entity.velocity;
     position.x += velocity.x * dt;
@@ -61,7 +53,10 @@ ngEcs.$s('physics', {
   },
   $render: function () {
     // called once after the update cycle
-  }
+  },
+  $renderEach: function (entity) {
+    // called once per entity per update cycle
+  },
 });
 ```
 
@@ -76,18 +71,10 @@ You can also listen for entities to be added to the family:
 ```js
 ngEcs.$s('physics', {
   $require: ['position', 'velocity'],
-  $update: function (entity, dt) {
-    // same as above
-  },
-  $updateEach: function (entity, dt) {
-    // same as above
-  },
-  $render: function () {
-    // same as above
-  },
+  /* update, updateEach, etc */
   $entityAdded(entity) {
     // This function is called whenever an entity with both 'position' and
-    // 'velocity' components is added to the world or when a component
+    // 'velocity' components is added to the engine or when a component
     // is added that causes the contain both 'position' and
     // 'velocity' components
   },
@@ -149,4 +136,3 @@ ngEcs.$start();
 
 ngEcs.$stop();
 ```
-
