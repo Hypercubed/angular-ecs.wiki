@@ -56,3 +56,12 @@ e.$remove('position');
 
 assert(typeof e.position === undefined);
 ```
+
+## Selecting entities
+
+Entities add to the engine can be accessed by id either in the `entities` property of the game engine or using the `$entities` service.
+
+```
+thePlayer = ngEcs.entities.thePlayer;
+assert(thePlayer  === $entities.thePlayer);
+```
