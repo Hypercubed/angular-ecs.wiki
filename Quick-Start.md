@@ -1,11 +1,3 @@
-## Terminology
-
-Entity: An entity is a general purpose object. In ngEcs an entity is a JavaScript object that contains a unique id and properties corresponding to components.
-
-Component: A component is the raw data and behavior for for one aspect of the game object.  In ngEcs an entity is a JavaScript object.
-
-System: A system is a set of functions an d properties that performs global actions on game entities.
-
 ## Define a Component
 
 Components in ngEcs are defined by standard JavaScript Object constructor functions. You define a component using a prototype object or with a JS object constructor function. (see [components](../components) for more information of creating components)
