@@ -57,11 +57,21 @@ e.$remove('position');
 assert(typeof e.position === undefined);
 ```
 
-## Selecting entities
+## Selecting entities by id
 
 Entities add to the engine can be accessed by id either in the `entities` property of the game engine or using the `$entities` service.
 
 ```
-thePlayer = ngEcs.entities.thePlayer;
+var thePlayer = ngEcs.entities.thePlayer;
 assert(thePlayer  === $entities.thePlayer);
 ```
+
+## Selecting entities by family
+
+A family of entities can be selected by providing an array of compoenent keys:
+
+```
+var moving = ngEcs.$f(['position','velocity');
+```
+
+See [Families](../Families).
