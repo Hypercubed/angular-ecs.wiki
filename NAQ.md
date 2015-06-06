@@ -18,7 +18,7 @@ No.  angular-ecs is still a work in progress and probably will never be used for
 
 ## When should I use angular-ecs?
 
-If you want to make a web based game with the primary interface using AngularJS and/or you want to take advantage of AngualrJS services and modules.  If your game's interface is not angular (for example rendered graphics in canvas) then there is likely better solutions out there.
+If you want to make a web based game with the primary interface using AngularJS and/or you want to take advantage of AngularJS services and modules.  If your game's interface is not angular (for example rendered graphics in canvas) then there is likely better solutions out there.
 
 ## But canvas is faster!
 
