@@ -1,6 +1,6 @@
 ## Code Examples
 
-* <http://embed.plnkr.co/jaCjLH/preview>
+* [Movement](http://embed.plnkr.co/jaCjLH/preview)
 
 ## Game Demos
 
