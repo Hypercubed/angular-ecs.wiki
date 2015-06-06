@@ -12,7 +12,7 @@ Many ECS engines use linked lists internally to store game objects (entities, sy
 
 The Entity-component-system (ECS) pattern is an architectural pattern often used in game development. The ECS pattern follows the Composition over inheritance principle allowing greater flexibility in defining game entities. In ECS every game Entity consists of one or more components which add additional behavior or functionality. Therefore the behavior of an entity can be changed adding or removing components.
 
-## Should I use angular-ecs for my production game?
+## Should I use angular-ecs for my production AAA game?
 
 No.  angular-ecs is still a work in progress and probably will never be used for high-end games.  Many things can change.  With that said I think angular-ecs is simple enough that you can easily use it prototype web games where you already intend on using AngularJS.
 
