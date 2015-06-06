@@ -20,6 +20,10 @@ No.  angular-ecs is still a work in progress and probably will never be used for
 
 If you want to make a web based game with the primary interface using AngularJS and/or you want to take advantage of AngualrJS services and modules.  If your game's interface is not angular (for example rendered graphics in canvas) then there is likely better solutions out there.
 
+## But canvas is faster!
+
+That is not a question...  Actually there is no reason you cannot use canvas within an angular application.  I'm sure ngEcs will work just fine with pixi.js and easeljs.  However, if you find that you are not using Angular systems at all then this engine is probably not right for you.
+
 ## What is with all the functions starting with signs?
 
 For entities, systems, and components I've chosen a pattern where functions and properties starting with a $ considered data (state).  This makes it easy to serialize these to and from local-storage, a database, or rest API.  Additionally, properties starting with an underscore are considered state, but not a component when attached to an entity.
@@ -30,7 +34,7 @@ The components part of ngEcs has nothing to do with web components or Angular 2 
 
 ## I have a great idea to make angular-ecs better.
 
-That is not a question... but great!  Pull requests and issues are appreciated.  You can also send me a message on gitter.  [![Join the chat at https://gitter.im/Hypercubed/angular-ecs](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Hypercubed/angular-ecs?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+Again not a question... but great!  Pull requests and issues are appreciated.  You can also send me a message on gitter.  [![Join the chat at https://gitter.im/Hypercubed/angular-ecs](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Hypercubed/angular-ecs?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ## Can I give you lots of money so you can work on this project full time?
 
