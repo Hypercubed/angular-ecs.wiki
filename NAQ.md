@@ -6,7 +6,7 @@ There are many great game engines available for JavaScript. Many include all the
 
 ## What?
 
-Many ECS engines use linked lists internally to store game objects (entities, systems, etc).  They do this to optimize insertion and deletion.  These data structures don't play well with angular, especially angular directives.  The result of using another ECS engine is the need to constantly push ECS engine objects to JS Arrays for viewing in Angular.  I argue that if you are using angular for your view layer this costs outweighs the advantage during insert and delete (this is conjecture on my part, I could be wrong).  A second advantage is the ease of serialization.  ngEcs objects are easy to serialize to and from localstorage, a database, or rest API.
+Many ECS engines use linked lists internally to store game objects (entities, systems, etc).  They do this to optimize insertion and deletion.  These data structures don't play well with angular, especially angular directives.  The result of using another ECS engine is the need to constantly push ECS engine objects to JS Arrays for viewing in Angular.  I argue that if you are using angular for your view layer this costs outweighs the advantage during insert and delete (this is conjecture on my part, I could be wrong).  A second advantage is the ease of serialization.  ngEcs objects are easy to serialize to and from localstorage, a database, JSON files, or rest API.
 
 ## How?
 
