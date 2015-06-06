@@ -4,7 +4,7 @@
 
 [[Components]]: A component is the raw data and behavior for one aspect of the game object. In ngEcs an components is a JavaScript object property attached to an entity.  Any property of an entity that does not begin with an underscore or an dollar sign is considered a component.
 
-[[Systems]]: A system is a set of functions and properties that performs global actions on game entities.  In ngEcs systems are defined by a configuration object that is added to the game engine.  When a systems is added to the engine various signal listeners are added to the game engine and to appropriate families based on the system definition.
+[[Systems]]: A system is a set of functions and properties that performs global actions on game entities.  In ngEcs systems are defined by a configuration object that is added to the game engine.  When a systems is added to the engine various signal listeners are added to the game engine and to (if required) to the cooresponding family based on the system definition.
 
 ## ngEcs specific
 
