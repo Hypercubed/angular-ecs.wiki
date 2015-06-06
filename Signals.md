@@ -1,5 +1,7 @@
 Internally ngEcs uses [js-signals](https://millermedeiros.github.io/js-signals/) for events and messaging.  Signals are attached to the ngEcs engine, entities, and to entity families.
 
+[Comparison between different Observer Pattern implementations](https://github.com/millermedeiros/js-signals/wiki/Comparison-between-different-Observer-Pattern-implementations)
+
 ## ngEcs
 
 `.started`  -- Dispatched when `ngEcs.start()` is called.
