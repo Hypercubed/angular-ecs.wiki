@@ -1,6 +1,7 @@
 ## Code Examples
 
 * [Movement](http://embed.plnkr.co/jaCjLH/preview)
+* [Flying Purple Circle Eater](http://embed.plnkr.co/UEoUzK/preview)
 
 ## Game Demos
 
