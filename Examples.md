@@ -4,6 +4,7 @@
 * [Improved Movement](http://embed.plnkr.co/qIHtjP/preview)
 * [Improved Movement with components](http://embed.plnkr.co/QbrZkg/preview)
 * [Flying Purple Circle Eater](http://embed.plnkr.co/UEoUzK/preview)
+* [One-eyed Flying Purple Circle Eater](http://embed.plnkr.co/UEoUzK/preview)
 
 ## Game Demos
 
