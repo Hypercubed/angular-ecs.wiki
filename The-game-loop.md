@@ -8,6 +8,6 @@ The following is an outline of the game engine loop:
     * The amount of time since the last frame is calculated and added to any remaining time from the last frame
     * The `ngEcs.updated` signal is dispatched zero, once, or more times as needed depending on the desired update frames per second (as set in ngEcs.$fps, 60 by default).
     * The `ngEcs.rendered` signal is dispatched once.
-    * `$rootScope.asycApply()` is called to update the angular GUI.  (actually $rootScope.asycApply is a low priority listener attached to ngEcs.rendered)
+      * `$rootScope.asycApply()` is called to update the angular GUI.  `$rootScope.asycApply` is a low priority listener attached to `ngEcs.rendered`.
   
 See [Fixing Our Timestep](http://codeincomplete.com/posts/2013/12/4/javascript_game_foundations_the_game_loop/#fixing-our-timestep)
