@@ -25,7 +25,8 @@ ngEcs.$s('physics', {
     // called zero, once, or more times per update cycle depending on fps (ngEcs.$fps)
   },
   $updateEach: function (entity, dt) {
-    // called zero, once, or more times per update cycle depending on fps per entity per update cycle
+    // called zero, once, or more times per update cycle (depending on fps)
+    // per entity per update cycle
   },
   $render: function () {
     // called once after the update cycle
