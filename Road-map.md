@@ -1,0 +1,25 @@
+## Design goals
+
+* plays nice with AngularJS services and directives
+* uses angular for DI
+* take advantage of AngularJs tools
+* easy to serialize entities
+* feels like part of angular
+* don't fight angular or JavaScript
+* understand and take advantage of browser optimization
+
+## Current Features
+
+* Light-weight ECS engine
+* Signals based engine
+* Entity, system, and component manager
+* Serializable state
+
+## Planned Features
+
+* Engine/entity fsm
+* Scene manager (sets of systems)
+* Physics module
+* DOM module
+* Stats meter module
+* Pixi or craftjs module
