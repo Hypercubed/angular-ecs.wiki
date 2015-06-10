@@ -26,5 +26,5 @@
 
 ## Ideas
 
-* Interpolated Physics Rendering (Interpolated Physics Rendering)
+* Interpolated Physics Rendering (http://kirbysayshi.com/2013/09/24/interpolated-physics-rendering.html)
 * Systems that execute in web-workers
