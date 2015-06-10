@@ -4,6 +4,7 @@
 * uses angular for DI
 * take advantage of AngularJs tools
 * easy to serialize entities
+* no special component type (anything can be a component)
 * feels like part of angular
 * don't fight angular or JavaScript
 * understand and take advantage of browser optimization
