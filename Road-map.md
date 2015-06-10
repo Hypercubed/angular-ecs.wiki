@@ -17,6 +17,7 @@
 
 ## Planned Features
 
+* Serialization helpers
 * System priority maps to engine signals
 * Engine/entity fsm
 * Scene manager (sets of systems managed by fsm)
