@@ -18,8 +18,13 @@
 ## Planned Features
 
 * Engine/entity fsm
-* Scene manager (sets of systems)
+* Scene manager (sets of systems managed by fsm)
 * Physics module
 * DOM module
 * Stats meter module
-* Pixi or craftjs module
+* Pixi or createjs/easeljs module
+
+## Ideas
+
+* Interpolated Physics Rendering (Interpolated Physics Rendering)
+* Systems that execute in web-workers
