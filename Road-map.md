@@ -13,7 +13,7 @@
 
 * Light-weight ECS engine
 * Signals based engine
-* Entity, system, and component manager
+* Entity (and entity families), system, and component manager
 * Serializable state
 
 ## Planned Features
