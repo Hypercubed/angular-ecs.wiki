@@ -17,14 +17,20 @@
 
 ## Planned Features
 
+* System priority maps to engine signals
 * Engine/entity fsm
 * Scene manager (sets of systems managed by fsm)
 * Physics module
 * DOM module
 * Stats meter module
 * Pixi or createjs/easeljs module
+* Angular directives
 
 ## Ideas
 
 * Interpolated Physics Rendering (http://kirbysayshi.com/2013/09/24/interpolated-physics-rendering.html)
 * Systems that execute in web-workers
+
+## Really crazy ideas
+
+* A system is an entity?
