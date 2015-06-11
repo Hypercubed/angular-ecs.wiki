@@ -1,8 +1,9 @@
 ## Design goals
 
+* light-weight and modular
 * plays nice with AngularJS services and directives
 * uses angular for DI
-* take advantage of AngularJs tools
+* take advantage of AngularJs untilities
 * easy to serialize entities
 * no special component type (anything can be a component)
 * feels like part of angular
