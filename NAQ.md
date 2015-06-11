@@ -20,13 +20,17 @@ No.  angular-ecs is still a work in progress and probably will never be used for
 
 If you want to make a web based game with the primary interface using AngularJS and/or you want to take advantage of AngularJS services and modules.  If your game's interface is not angular (for example rendered graphics in canvas) then there is likely better solutions out there.
 
+## Where is the physics engine?  I needed collision detection.
+
+At the moment angular ecs is a light-weight module for managing entities in angular.  By design it is easy to expand with custom systems and components.  I plan to eventually create some option system-component modules but for now they are roll your own.  Check out the [[examples]] for how this is done.
+
 ## But canvas is faster!
 
-That is not a question...  Actually there is no reason you cannot use canvas within an angular application.  I'm sure ngEcs will work just fine with pixi.js and easeljs.  However, if you find that you are not using Angular systems at all then this engine is probably not right for you.
+That is not a question...  Actually there is no reason you cannot use canvas within an angular application.  I'm sure ngEcs will work just fine with [pixi.js](http://www.pixijs.com/) and [easeljs](http://createjs.com/).  However, if you find that you are not using Angular systems at all then this engine is probably not right for you.
 
-## What is with all the functions starting with signs?
+## What is with all the functions starting with dollar signs?
 
-For entities, systems, and components I've chosen a pattern where functions and properties starting with a $ considered data (state).  This makes it easy to serialize these to and from local-storage, a database, or rest API.  Additionally, properties starting with an underscore are considered state, but not a component when attached to an entity.
+For entities, systems, and components I've chosen a pattern where functions and properties NOT starting with a $ are considered data (state).  This makes it easy to serialize these to and from local-storage, a database, or rest API.  Additionally, properties starting with an underscore are considered state, but not a component when attached to an entity.
 
 ## What! I was looking for web-components.
 
