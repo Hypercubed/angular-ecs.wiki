@@ -3,8 +3,10 @@
 * [Movement](http://embed.plnkr.co/jaCjLH/preview)
 * [Improved Movement](http://embed.plnkr.co/qIHtjP/preview)
 * [Improved Movement with components](http://embed.plnkr.co/QbrZkg/preview)
-* [Flying Purple Circle Eater](http://embed.plnkr.co/UEoUzK/preview)
-* [One-eyed Flying Purple Circle Eater](http://embed.plnkr.co/Nc2KIg/preview)
+* [Flying Purple Pimple Eater](http://embed.plnkr.co/UEoUzK/preview)
+* [One-eyed Flying Purple Pimple Eater](http://embed.plnkr.co/Nc2KIg/preview)
+
+* [Monster memory](http://embed.plnkr.co/2k0yrX/)
 
 ## Game Demos
 
