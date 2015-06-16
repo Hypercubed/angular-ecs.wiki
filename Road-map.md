@@ -28,6 +28,7 @@
 * Stats meter module
 * Pixi or createjs/easeljs module
 * Angular directives
+* ReactJS components
 
 ## Ideas
 
