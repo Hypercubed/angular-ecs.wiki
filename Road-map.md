@@ -39,3 +39,4 @@
 ## Really crazy ideas
 
 * A system is an entity?
+* Use Object.observe() instead of entity.$add/$remove! 
