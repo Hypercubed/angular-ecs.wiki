@@ -5,7 +5,8 @@
 * [Improved Movement with components](http://embed.plnkr.co/QbrZkg/preview)
 * [Flying Purple Pimple Eater](http://embed.plnkr.co/UEoUzK/preview)
 * [One-eyed Flying Purple Pimple Eater](http://embed.plnkr.co/Nc2KIg/preview)
-* [Monster memory](http://embed.plnkr.co/2k0yrX/)
+* [Monster memory](http://embed.plnkr.co/2k0yrX/preview)
+* [Cookie clicker](http://embed.plnkr.co/sO79j2/preview)
 
 ## Game Demos
 
