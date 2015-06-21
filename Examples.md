@@ -1,12 +1,12 @@
 ## Code Examples
 
-* [Movement](http://embed.plnkr.co/jaCjLH/preview)
-* [Improved Movement](http://embed.plnkr.co/qIHtjP/preview)
-* [Improved Movement with components](http://embed.plnkr.co/QbrZkg/preview)
-* [Flying Purple Pimple Eater](http://embed.plnkr.co/UEoUzK/preview)
-* [One-eyed Flying Purple Pimple Eater](http://embed.plnkr.co/Nc2KIg/preview)
-* [Monster memory](http://embed.plnkr.co/2k0yrX/preview)
-* [Cookie clicker](http://embed.plnkr.co/sO79j2/preview)
+* [Movement](http://plnkr.co/jaCjLH/)
+* [Improved Movement](http://plnkr.co/qIHtjP/)
+* [Improved Movement with components](http://plnkr.co/QbrZkg/)
+* [Flying Purple Pimple Eater](http://plnkr.co/UEoUzK/)
+* [One-eyed Flying Purple Pimple Eater](http://plnkr.co/Nc2KIg/)
+* [Monster memory](http://plnkr.co/2k0yrX/)
+* [Cookie clicker](http://plnkr.co/sO79j2/)
 
 ## Snippets
 
