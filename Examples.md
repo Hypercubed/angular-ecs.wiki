@@ -7,7 +7,7 @@
 * [One-eyed Flying Purple Pimple Eater](http://plnkr.co/Nc2KIg/)
 * [Monster memory](http://plnkr.co/2k0yrX/)
 * [Cookie clicker](http://plnkr.co/sO79j2/)
-
+* [RPG idle](http://plnkr.co/GWU2uv)
 ## Snippets
 
 * [DOM Element](https://gist.github.com/Hypercubed/b49dfd5b13d7e3100859)
