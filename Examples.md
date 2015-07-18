@@ -8,6 +8,8 @@
 * [Monster memory](http://plnkr.co/2k0yrX/)
 * [Cookie clicker](http://plnkr.co/sO79j2/)
 * [RPG idle](http://plnkr.co/GWU2uv)
+* [Whack-a-Chick](http://embed.plnkr.co/yb5p7n/preview)
+
 ## Snippets
 
 * [DOM Element](https://gist.github.com/Hypercubed/b49dfd5b13d7e3100859)
